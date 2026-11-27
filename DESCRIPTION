@@ -1,0 +1,15 @@
+Package: faturamentovarejo
+Title: Analise de Faturamento de Lojas de uma Rede de Varejo
+Version: 0.0.0.9000
+Authors@R: 
+    person("Claudyr", "Oliveira", , "clauddyr.oliveira@ufpr.br", role = c("aut", "cre"))
+Description: Le, organiza e resume dados simulados do faturamento mensal
+    de lojas de uma rede de varejo (em milhares de reais) entre 2023 e
+    2025, oferecendo metodos de impressao e visualizacao.
+License: GPL (>= 3)
+Depends: 
+    R (>= 4.1.0)
+Encoding: UTF-8
+Language: pt-BR
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
