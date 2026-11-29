@@ -1,0 +1,51 @@
+---
+title: "Analise do Faturamento das Lojas da Rede de Varejo (2023-2025)"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Analise do Faturamento das Lojas da Rede de Varejo (2023-2025)}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 7, fig.height = 4.5)
+```
+
+## Introducao
+
+O pacote **faturamentovarejo** organiza, valida e resume os dados simulados do faturamento mensal (em milhares de reais) das unidades de uma rede de varejo entre os anos de 2023 e 2025, associados ao cadastro das lojas. Para comparar unidades com areas de vendas distintas (`area_m2`), adota-se a **medida relativa** (`faturamento / area_m2`, em milhares de reais por metro quadrado).
+
+```{r carregamento}
+library(faturamentovarejo)
+```
+
+## Leitura, arrumacao e conferencia dos dados
+
+```{r leitura-conferencia}
+brutos <- ler_dados_brutos()
+brutos$cadastro
+dados_arrumados <- arrumar_dados(brutos)
+conferencia <- conferir_dados_brutos(dados_arrumados)
+knitr::kable(conferencia, col.names = c("Ano", "Observacoes", "Meses ausentes", "Soma (mil R$)"), digits = 1)
+```
+
+## Classe S3 `faturamento` e resumos estatisticos
+
+```{r resumo}
+fat <- faturamento()
+print(fat)
+resumo <- summary(fat)
+print(resumo)
+```
+
+## Visualizacoes
+
+```{r grafico-base}
+plot(fat)
+```
+
+```{r grafico-ggplot2, fig.height = 6.5}
+if (requireNamespace("ggplot2", quietly = TRUE)) {
+  ggplot2::autoplot(fat)
+}
+```

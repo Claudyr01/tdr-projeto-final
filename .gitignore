@@ -3,3 +3,6 @@
 .RData
 .Ruserdata
 *:Zone.Identifier
+inst/doc
+/doc/
+/Meta/
