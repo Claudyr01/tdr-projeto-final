@@ -28,3 +28,6 @@ Suggests:
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
 VignetteBuilder: knitr
+URL: https://claudyr01.github.io/tdr-projeto-final/,
+    https://github.com/Claudyr01/tdr-projeto-final
+BugReports: https://github.com/Claudyr01/tdr-projeto-final/issues

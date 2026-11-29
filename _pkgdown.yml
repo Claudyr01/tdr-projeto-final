@@ -1,0 +1,30 @@
+url: https://claudyr01.github.io/tdr-projeto-final/
+template:
+  bootstrap: 5
+lang: pt
+reference:
+  - title: Leitura de dados brutos
+    desc: Funcoes para localizar e ler os arquivos CSV originais de cadastro e faturamento.
+    contents:
+      - caminho_dados_brutos
+      - ler_cadastro
+      - ler_faturamento_anual
+      - ler_dados_brutos
+  - title: Arrumacao e conferencia
+    desc: Integracao das tabelas anuais ao cadastro e calculo da medida relativa.
+    contents:
+      - arrumar_dados
+      - conferir_dados_brutos
+  - title: Classe S3 faturamento e resumos
+    desc: Construtor e metodos de impressao e resumo estatistico.
+    contents:
+      - new_faturamento
+      - faturamento
+      - print.faturamento
+      - summary.faturamento
+      - print.summary.faturamento
+  - title: Visualizacao
+    desc: Metodos graficos em R base e ggplot2.
+    contents:
+      - plot.faturamento
+      - autoplot.faturamento
