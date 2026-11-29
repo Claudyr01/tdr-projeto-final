@@ -1,0 +1,9 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  faturamentovarejo: faturamentovarejo.html
+last_built: 2026-11-29T20:39Z
+urls:
+  reference: https://claudyr01.github.io/tdr-projeto-final/reference
+  article: https://claudyr01.github.io/tdr-projeto-final/articles
